@@ -1,0 +1,24 @@
+{
+  "model_name": "Extra Trees",
+  "features": [
+    "area_sqft",
+    "bedrooms",
+    "bathrooms",
+    "property_age_years",
+    "parking_spaces",
+    "floor_number",
+    "city",
+    "locality_tier",
+    "furnishing",
+    "property_type"
+  ],
+  "target": "price_lakh_inr",
+  "currency": "INR",
+  "unit": "lakh",
+  "dataset_type": "synthetic educational demonstration dataset",
+  "metrics": {
+    "MAE_lakh": 18.581593301632388,
+    "RMSE_lakh": 69.80349251952406,
+    "R2": 0.9863733418609001
+  }
+}
